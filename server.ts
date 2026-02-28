@@ -14,7 +14,6 @@ export const createServer = () => {
         tools: {},
         resources: { subscribe: true },
         prompts: {},
-        elicitation: {},
       },
     }
   );
